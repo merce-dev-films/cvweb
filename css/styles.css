@@ -658,3 +658,85 @@ img {
     max-width: 240px;
   }
 }
+/* ==========================================================================
+   14. HERO EN DOS COLUMNAS CON FICHA TÉCNICA
+   ========================================================================== */
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.25fr 0.75fr;
+  gap: 3rem;
+  align-items: center;
+  width: 100%;
+}
+
+.hero-frame {
+  border: 1px solid var(--border);
+  background: rgba(255, 255, 255, 0.02);
+  padding: 1.5rem;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.frame-top,
+.frame-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  border-bottom: 1px solid var(--border);
+  padding-bottom: 0.75rem;
+}
+
+.frame-bottom {
+  border-bottom: none;
+  border-top: 1px solid var(--border);
+  padding-bottom: 0;
+  padding-top: 0.75rem;
+  opacity: 0.6;
+}
+
+.frame-rec {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--text-primary);
+}
+
+.frame-rec .dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e5e5e5;
+  display: inline-block;
+}
+
+.frame-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+}
+
+.frame-line {
+  margin: 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  color: var(--text-primary);
+}
+
+.frame-line span {
+  color: var(--text-muted);
+}
+
+/* En móvil se apila debajo del texto */
+@media (max-width: 900px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+}
