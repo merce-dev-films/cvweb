@@ -45,8 +45,15 @@ export default async function handler(req, res) {
     );
 
     const data = await response.json();
-    const respuestaIA = data?.candidates?.[0]?.content?.parts?.[0]?.text || 'No pude generar una respuesta en este momento.';
 
+    // Si Google devuelve un error, lo imprimimos y lo mandamos al chat para verlo
+    if (!response.ok || data.error) {
+      console.error('Error de Gemini:', data);
+      const detalle = data?.error?.message || `Error HTTP ${response.status}`;
+      return res.status(200).json({ respuesta: `Error de Gemini: ${detalle}` });
+    }
+
+    const respuestaIA = data?.candidates?.[0]?.content?.parts?.[0]?.text || 'Sin texto en la respuesta.';
     return res.status(200).json({ respuesta: respuestaIA });
   } catch (error) {
     console.error(error);
