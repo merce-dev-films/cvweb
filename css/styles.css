@@ -659,7 +659,7 @@ img {
   }
 }
 /* ==========================================================================
-   14. HERO EN DOS COLUMNAS CON FICHA TÉCNICA
+   14. HERO EN DOS COLUMNAS (TIPOGRAFÍA ORIGINAL + FICHA TÉCNICA)
    ========================================================================== */
 .hero-grid {
   display: grid;
@@ -669,6 +669,46 @@ img {
   width: 100%;
 }
 
+/* Aseguramos la tipografía editorial original en el título */
+.hero-content h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 400;
+  line-height: 1.05;
+  font-size: clamp(3rem, 6vw, 5.2rem);
+  margin: 0.75rem 0 1.25rem;
+}
+
+.hero-content h1 em {
+  font-style: italic;
+  color: var(--text-muted);
+}
+
+.hero-content p {
+  font-family: 'Inter', sans-serif;
+  color: var(--text-muted);
+  max-width: 52ch;
+  line-height: 1.6;
+}
+
+/* Botón secundario transparente con borde (como antes) */
+.hero-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+}
+
+.btn-secondary {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border);
+}
+
+.btn-secondary:hover {
+  border-color: var(--text-primary);
+}
+
+/* Tarjeta de ficha técnica a la derecha */
 .hero-frame {
   border: 1px solid var(--border);
   background: rgba(255, 255, 255, 0.02);
