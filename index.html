@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mercè Pinar Garcia — Desarrollo Web &amp; Audiovisual</title>
+  <meta name="description" content="CV web de Mercè Pinar Garcia: desarrolladora web en formación (DAW) con trayectoria previa en edición de vídeo y producción audiovisual.">
+
+  <!-- Tipografías cinematográficas: editorial + técnica + código de tiempo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Barra de navegación minimalista con Timecode -->
+  <header class="site-header">
+    <div class="header-left">
+      <a href="#inicio" class="brand">MERCÈ PINAR</a>
+      <span class="timecode" aria-hidden="true">TC <span id="timecode-display">00:00:00:00</span></span>
+    </div>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <a href="#sobre-mi">Perfil</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#estudios">Formación</a>
+      <a href="#experiencia">Trayectoria</a>
+      <button id="print-cv-btn" class="btn-link" type="button">CV / PDF</button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- 00 / Escena de apertura (Hero) -->
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <p class="meta-label">SANT POL DE MAR · WEB DEV &amp; AUDIOVISUAL</p>
+        <h1 class="hero-title">
+          Desarrollo web<br>
+          <em>con mirada de cine.</em>
+        </h1>
+        <p class="hero-subtitle">
+          Estudiante de Desarrollo de Aplicaciones Web (DAW) con trayectoria previa en edición de vídeo y producción audiovisual.
+          Construyo aplicaciones sólidas cuidando la narrativa visual y el detalle.
+        </p>
+        <div class="hero-actions">
+          <a href="#proyectos" class="btn btn-primary">Ver proyectos</a>
+          <button id="open-chat-btn" class="btn btn-ghost" type="button">Entrevista mi CV (IA)</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / Sobre mí -->
+    <section id="sobre-mi" class="section-block">
+      <header class="section-header">
+        <span class="meta-label">01 / SINOPSIS</span>
+        <h2>Perfil</h2>
+      </header>
+
+      <div class="about-content">
+        <p>
+          Actualmente estoy cursando el <strong>CFGS en Desarrollo de Aplicaciones Web (DAW)</strong> en la UOC,
+          centrándome en el desarrollo full-stack, bases de datos y despliegue en equipo.
+        </p>
+        <p>
+          Mi base previa como técnica audiovisual y editora de vídeo —en entornos exigentes como televisión en directo, hospital y proyectos independientes—
+          me aporta temple bajo presión, organización y un criterio visual muy definido desde detrás de la cámara.
+        </p>
+      </div>
+    </section>
+
+    <!-- 02 / Proyectos (Web Dev protagonista / Audiovisual complementario) -->
+    <section id="proyectos" class="section-block">
+      <header class="section-header">
+        <span class="meta-label">02 / SELECCIÓN</span>
+        <h2>Proyectos</h2>
+      </header>
+
+      <!-- BLOQUE 1: Protagonista -->
+      <div class="projects-subsection">
+        <h3 class="subsection-title">Desarrollo Web</h3>
+        <div class="projects-grid web-featured">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/techbite.jpg" alt="Landing page de TechBite">
+            </div>
+            <div class="project-meta">
+              <span class="meta-label">HTML · CSS · JS · 2026</span>
+              <h4>TechBite</h4>
+              <p><strong>Rol:</strong> Diseño de identidad, maquetación y despliegue.</p>
+              <p>Landing page publicada en GitHub Pages acompañada de un spot promocional de 20s en Premiere Pro.</p>
+              <div class="project-links">
+                <a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">Código ↗</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/chinook.jpg" alt="Proyecto de base de datos Chinook en UOC">
+            </div>
+            <div class="project-meta">
+              <span class="meta-label">MYSQL · UOC · 2026</span>
+              <h4>Proyecto Chinook</h4>
+              <p><strong>Rol:</strong> Desarrollo de lógica en base de datos y trabajo en equipo.</p>
+              <p>Triggers, funciones definidas por el usuario, cursores, eventos programados y optimización de consultas.</p>
+              <div class="project-links">
+                <a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">Código ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- BLOQUE 2: Complementario -->
+      <div class="projects-subsection audiovisual-secondary">
+        <h3 class="subsection-title">Audiovisual &amp; Vídeo</h3>
+        <div class="projects-grid">
+          <article class="project-card">
+            <div class="project-media">
+              <img src="assets/mercefilms.jpg" alt="Portfolio audiovisual mercefilms.com">
+            </div>
+            <div class="project-meta">
+              <span class="meta-label">FILMMAKING &amp; EDICIÓN</span>
+              <h4>mercefilms.com</h4>
+              <p>Portfolio de bodas, documentales y cortometrajes con estética oscura y minimalista.</p>
+              <div class="project-links">
+                <a href="https://mercefilms.com" target="_blank" rel="noopener noreferrer">Visitar web ↗</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Habilidades / Stack técnico (Web Dev primero) -->
+    <section id="skills" class="section-block">
+      <header class="section-header">
+        <span class="meta-label">03 / EQUIPO TÉCNICO</span>
+        <h2>Herramientas</h2>
+      </header>
+
+      <div class="skills-grid">
+        <div class="skill-group skill-primary">
+          <h3>Desarrollo Web &amp; Sistemas</h3>
+          <ul class="skill-list">
+            <li>HTML5 &amp; CSS3</li>
+            <li>JavaScript</li>
+            <li>PHP &amp; Laravel</li>
+            <li>Java &amp; JavaFX</li>
+            <li>MySQL &amp; MariaDB</li>
+            <li>Python</li>
+            <li>Git &amp; GitHub</li>
+            <li>Docker</li>
+          </ul>
+        </div>
+
+        <div class="skill-group skill-secondary">
+          <h3>Audiovisual &amp; Diseño</h3>
+          <ul class="skill-list">
+            <li>Premiere Pro</li>
+            <li>After Effects</li>
+            <li>Photoshop &amp; Illustrator</li>
+            <li>Figma &amp; Adobe XD</li>
+            <li>Sony Alpha a7 III</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 / Estudios (DAW primero) -->
+    <section id="estudios" class="section-block">
+      <header class="section-header">
+        <span class="meta-label">04 / FORMACIÓN</span>
+        <h2>Estudios</h2>
+      </header>
+
+      <div class="credits-list">
+        <article class="credit-item">
+          <time class="credit-date">EN CURSO</time>
+          <div class="credit-info">
+            <h3>CFGS Desarrollo de Aplicaciones Web (DAW)</h3>
+            <p class="credit-place">Universitat Oberta de Catalunya (UOC)</p>
+            <p>Desarrollo frontend y backend, bases de datos relacionales (MySQL/MariaDB), Java, PHP, JavaScript y despliegue en equipo.</p>
+          </div>
+        </article>
+
+        <article class="credit-item">
+          <time class="credit-date">TITULACIÓN</time>
+          <div class="credit-info">
+            <h3>Técnica en Imagen y Sonido</h3>
+            <p class="credit-place">Formación Audiovisual</p>
+            <p>Cámara, iluminación, realización, montaje y postproducción de vídeo y sonido.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 05 / Experiencia -->
+    <section id="experiencia" class="section-block">
+      <header class="section-header">
+        <span class="meta-label">05 / CRÉDITOS</span>
+        <h2>Experiencia</h2>
+      </header>
+
+      <div class="credits-list">
+        <article class="credit-item">
+          <time class="credit-date">OCT 2026 — ACTUAL</time>
+          <div class="credit-info">
+            <h3>Editora de Vídeo &amp; Diseñadora Creativa</h3>
+            <p class="credit-place">Aula Inmobiliaria · Remoto (Jornada parcial)</p>
+            <p>Edición de piezas dinámicas en After Effects, animación tipográfica e integración de avatares IA.</p>
+          </div>
+        </article>
+
+        <article class="credit-item">
+          <time class="credit-date">2023 — MAY 2026</time>
+          <div class="credit-info">
+            <h3>Técnica Audiovisual</h3>
+            <p class="credit-place">Hospital de Sant Pau · Barcelona</p>
+            <p>Producción, grabación y edición de contenido audiovisual en entorno sanitario durante dos años y medio.</p>
+          </div>
+        </article>
+
+        <article class="credit-item">
+          <time class="credit-date">FREELANCE</time>
+          <div class="credit-info">
+            <h3>Filmmaker, Editora &amp; Fotógrafa</h3>
+            <p class="credit-place">mercefilms.com · Proyectos independientes</p>
+            <p>Cobertura y montaje de bodas, sesiones de familia y maternidad, documentales y cortometrajes.</p>
+          </div>
+        </article>
+
+        <article class="credit-item">
+          <time class="credit-date">TV EN DIRECTO</time>
+          <div class="credit-info">
+            <h3>Auxiliar de Realización y Player en Directo</h3>
+            <p class="credit-place">Gol TV (Mediapro)</p>
+            <p>Apoyo en realización y operación de lanzador de vídeos en emisiones deportivas en directo.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- 06 / Cierre y contacto -->
+  <footer id="contacto" class="site-footer">
+    <span class="meta-label">06 / CONTACTO</span>
+    <h2 class="footer-title">¿Hablamos?</h2>
+    <div class="footer-links">
+      <button id="copy-email-btn" class="btn-link" type="button" data-email="tuemail@ejemplo.com">
+        Copiar email
+      </button>
+      <a href="https://mercefilms.com" target="_blank" rel="noopener noreferrer">mercefilms.com</a>
+      <a href="https://github.com/tu-usuario" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://www.linkedin.com/in/merce-pinar/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+    <p class="footer-copy">&copy; 2026 Mercè Pinar Garcia</p>
+  </footer>
+
+  <!-- Aviso flotante al copiar email -->
+  <div id="toast" class="toast" role="status" aria-live="polite" aria-hidden="true">
+    Email copiado al portapapeles
+  </div>
+
+  <!-- Botón flotante para abrir el asistente IA -->
+  <button id="floating-chat-btn" class="floating-chat-btn" type="button" aria-label="Abrir asistente IA">
+    IA
+  </button>
+
+  <!-- Panel lateral del asistente IA -->
+  <aside id="ai-drawer" class="ai-drawer" aria-hidden="true" aria-label="Asistente IA de Mercè">
+    <div class="ai-drawer-header">
+      <div>
+        <span class="meta-label">ASISTENTE DE SELECCIÓN</span>
+        <h3>Entrevista mi CV</h3>
+      </div>
+      <button id="close-chat-btn" class="btn-icon" type="button" aria-label="Cerrar chat">&times;</button>
+    </div>
+
+    <div id="ai-messages" class="ai-messages">
+      <p class="ai-msg bot">
+        Hola, soy el asistente de Mercè. Puedes preguntarme sobre sus proyectos en DAW, su stack técnico o su trayectoria audiovisual.
+      </p>
+    </div>
+
+    <!-- Preguntas rápidas (chips) -->
+    <div class="ai-chips">
+      <button type="button" class="chip-btn" data-question="¿Por qué Mercè encaja en un equipo junior de desarrollo web?">¿Por qué encaja en junior?</button>
+      <button type="button" class="chip-btn" data-question="Haz un resumen de su experiencia y perfil en 20 segundos.">Resumen en 20 seg</button>
+      <button type="button" class="chip-btn" data-question="¿Qué tecnologías domina y cuáles está aprendiendo en DAW?">Stack y aprendizaje</button>
+    </div>
+
+    <form id="ai-form" class="ai-form">
+      <input id="ai-input" type="text" placeholder="Escribe tu pregunta..." autocomplete="off" required>
+      <button type="submit" class="btn btn-primary">Enviar</button>
+    </form>
+  </aside>
+
+  <script src="js/main.js"></script>
+  <script src="js/chat.js"></script>
+</body>
+</html>
