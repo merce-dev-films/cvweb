@@ -60,19 +60,28 @@ async function procesarPregunta(pregunta) {
   const textoLimpio = pregunta.trim();
   if (!textoLimpio) return;
 
-  // 1. Muestra tu pregunta en la derecha
   agregarMensaje(textoLimpio, 'user');
   aiInput.value = '';
 
-  // 2. Muestra un mensaje temporal de "Pensando..."
   const cargando = agregarMensaje('Pensando...', 'bot');
 
-  // 3. Simula un pequeño retardo realista (500ms) y muestra la respuesta
-  setTimeout(() => {
-    const respuesta = obtenerRespuestaLocal(textoLimpio);
-    cargando.textContent = respuesta;
-    aiMessages.scrollTop = aiMessages.scrollHeight;
-  }, 500);
+  try {
+    const res = await fetch('/api/chat', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ pregunta: textoLimpio })
+    });
+
+    if (!res.ok) throw new Error('Error en el servidor');
+
+    const data = await res.json();
+    cargando.textContent = data.respuesta;
+  } catch (error) {
+    // Si estás en local con Live Server (donde no existe /api/chat), usa la demo local
+    cargando.textContent = obtenerRespuestaLocal(textoLimpio);
+  }
+
+  aiMessages.scrollTop = aiMessages.scrollHeight;
 }
 
 // --------------------------------------------------------------------------
